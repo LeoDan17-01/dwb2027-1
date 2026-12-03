@@ -24,9 +24,9 @@ public class Category {
     }
 
     // Constructor
-    public Category(Integer category_id, String category, String tag,
+    public Category(Integer categoryId, String category, String tag,
                     Integer parentCategoryId, Integer status) {
-        this.category_id = category_id;
+        this.categoryId = categoryId;
         this.category = category;
         this.tag = tag;
         this.parentCategoryId = parentCategoryId;
@@ -34,12 +34,12 @@ public class Category {
     }
 
     // Getters y Setters
-    public Integer getCategory_id() {
-        return category_id; 
+    public Integer getCategoryId() {
+        return categoryId; 
     }
 
-    public void setCategory_id(Integer category_id) {
-        this.category_id = category_id;
+    public void setCategoryId(Integer categoryId) {
+        this.categoryId = categoryId;
     }
 
     public String getCategory() {
@@ -77,7 +77,7 @@ public class Category {
     // ToString 
     @Override
     public String toString() {
-        return "{" + category_id + ", \"" + category + "\", \"" + tag + "\", "
+        return "{" + categoryId + ", \"" + category + "\", \"" + tag + "\", "
                 + parentCategoryId + ", " + status + "}";
     }
 }

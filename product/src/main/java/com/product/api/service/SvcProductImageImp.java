@@ -20,7 +20,9 @@ import com.product.api.repository.RepoProductImage;
 import com.product.exception.ApiException;
 import com.product.exception.DBAccessException;
 import com.product.api.entity.ProductImage;
+import org.springframework.stereotype.Service;
 
+@Service
 public class SvcProductImageImp implements SvcProductImage {
 
     @Autowired
