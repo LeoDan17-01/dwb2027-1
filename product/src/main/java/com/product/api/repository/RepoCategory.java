@@ -24,7 +24,7 @@ public interface RepoCategory extends JpaRepository<Category, Integer> {
     @Query(value = "Select * from category order by category_id", nativeQuery = true)
     List<Category> findAll();
 
-    @Query(value = "Select * from category where status = 1 order by category_id", nativeQuery = true)
+    @Query (value = "Select * from category where status = 1 order by category_id", nativeQuery = true)
     List<Category> findActive();
 
     // Consulta para ver las categorias hijo de una categoria padre
