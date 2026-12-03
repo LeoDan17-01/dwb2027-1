@@ -50,7 +50,7 @@ public interface RepoCategory extends JpaRepository<Category, Integer> {
     // Consulta para crear una categoria
     @Modifying(clearAutomatically = true, flushAutomatically = true)
     @Transactional
-    @Query(value = "INSERT INTO category(category, tag, parent_category, status) VALUES (:category, :tag, 1)", nativeQuery = true)
+    @Query(value = "INSERT INTO category(category, tag, parent_category_id, status) VALUES (:category, :tag, :parent_category_id, 1)", nativeQuery = true)
     void create(@Param("category") String category, @Param("tag") String tag, @Param("parent_category_id") Integer parent_category_id);
 
     // Consulta para actualizar una categoria

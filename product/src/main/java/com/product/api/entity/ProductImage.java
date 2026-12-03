@@ -16,7 +16,7 @@ public class ProductImage {
     private Integer productImageId;
 
     @Column (name = "product_id")
-    private Integer product_id;
+    private Integer productId;
 
     @Column(name = "image" )
     private String image;
@@ -33,11 +33,11 @@ public class ProductImage {
     }
 
     public Integer getProduct_id() {
-        return product_id;
+        return productId;
     }
 
     public void setProduct_id(Integer product_id) {
-        this.product_id = product_id;
+        this.productId = productId;
     }
 
     public String getImage() {

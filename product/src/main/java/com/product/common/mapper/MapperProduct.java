@@ -17,7 +17,7 @@ public class MapperProduct {
 		List<DtoProductListOut> listproducts = new ArrayList<>();
 		for(Product product: products) {
 			listproducts.add(new DtoProductListOut(
-					product.getProduct_id(),
+					product.getProductId(),
 					product.getGtin(),
 					product.getProduct(),
 					product.getPrice(),
@@ -34,7 +34,7 @@ public class MapperProduct {
 		product.setDescription(dto.getDescription());
 		product.setPrice(dto.getPrice());
 		product.setStock(dto.getStock());
-		product.setCategory_id(dto.getCategory_id());
+		product.setCategoryId(dto.getCategory_id());
 		product.setStatus(1);
         
         return product;
@@ -42,19 +42,19 @@ public class MapperProduct {
 	
 	public Product fromDto(Integer id, DtoProductIn dto) {
 		Product product = fromDto(dto);
-		product.setProduct_id(id);
+		product.setProductId(id);
 		return product;
 	}
 
 	public DtoProductOut fromProduct(Product product){
 		DtoProductOut out = new DtoProductOut();
-		out.setProduct_id(product.getProduct_id());
+		out.setProduct_id(product.getProductId());
 		out.setGtin(product.getGtin());
 		out.setProduct(product.getProduct());
 		out.setDescription(product.getDescription());
 		out.setPrice(product.getPrice());
 		out.setStock(product.getStock());
-		out.setCategory_id(product.getCategory_id());
+		out.setCategory_id(product.getCategoryId());
 		out.setStatus(product.getStatus());
 		return out;
 	}
